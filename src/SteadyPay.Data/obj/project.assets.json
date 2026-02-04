@@ -1,0 +1,89 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "SteadyPay.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/SteadyPay.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SteadyPay.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SteadyPay.Core/1.0.0": {
+      "type": "project",
+      "path": "../SteadyPay.Core/SteadyPay.Core.csproj",
+      "msbuildProject": "../SteadyPay.Core/SteadyPay.Core.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "SteadyPay.Core >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/weirenchong/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Data/SteadyPay.Data.csproj",
+      "projectName": "SteadyPay.Data",
+      "projectPath": "/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Data/SteadyPay.Data.csproj",
+      "packagesPath": "/Users/weirenchong/.nuget/packages/",
+      "outputPath": "/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Data/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/weirenchong/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/SteadyPay.Core.csproj": {
+              "projectPath": "/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/SteadyPay.Core.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.123/libexec/sdk/8.0.123/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

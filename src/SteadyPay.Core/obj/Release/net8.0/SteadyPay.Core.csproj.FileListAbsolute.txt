@@ -1,0 +1,11 @@
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/bin/Release/net8.0/SteadyPay.Core.deps.json
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/bin/Release/net8.0/SteadyPay.Core.dll
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/bin/Release/net8.0/SteadyPay.Core.pdb
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.AssemblyInfoInputs.cache
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.AssemblyInfo.cs
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.csproj.CoreCompileInputs.cache
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.dll
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/refint/SteadyPay.Core.dll
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/SteadyPay.Core.pdb
+/Users/weirenchong/Documents/APP/SteadyPay/src/SteadyPay.Core/obj/Release/net8.0/ref/SteadyPay.Core.dll

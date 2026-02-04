@@ -1,0 +1,98 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="SteadyPay.App.Views.AssembleView">
+  <Grid RowDefinitions="Auto,*" ColumnDefinitions="2*,3*" Margin="16">
+    <Border Grid.Row="0" Grid.ColumnSpan="2" Classes="card">
+      <StackPanel Spacing="10">
+        <StackPanel>
+          <TextBlock Text="Build ISO8583 Message" FontSize="20" FontWeight="SemiBold" />
+          <TextBlock Text="Enter header + MTI + fields (1–64), then export HEX." Opacity="0.75" />
+        </StackPanel>
+
+        <WrapPanel VerticalAlignment="Center" HorizontalAlignment="Left">
+          <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+            <TextBlock Text="Profile" VerticalAlignment="Center" />
+            <ComboBox Width="220"
+                      ItemsSource="{Binding Profiles}"
+                      SelectedItem="{Binding SelectedProfile}">
+              <ComboBox.ItemTemplate>
+                <DataTemplate>
+                  <TextBlock Text="{Binding Name}" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+
+          <CheckBox Margin="16,0,0,0" Content="2-byte length prefix" IsChecked="{Binding IncludeLengthPrefix}" VerticalAlignment="Center" />
+
+          <Button Margin="16,0,0,0" Content="Build" Command="{Binding PackCommand}" />
+          <Button Margin="10,0,0,0" Content="Clear" Command="{Binding ClearValuesCommand}" />
+        </WrapPanel>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.Column="0" Classes="card card-tight" Margin="0,12,12,0">
+      <StackPanel Spacing="10">
+        <TextBlock Text="Fields (1-64)" FontWeight="SemiBold" />
+
+        <StackPanel Spacing="10" Margin="0,4,0,6">
+          <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+            <TextBlock Width="56" Text="H1" VerticalAlignment="Center" />
+            <TextBox Width="120" Watermark="2 hex" Text="{Binding H1Hex}" />
+            <TextBlock Foreground="#E11D48" FontSize="12" VerticalAlignment="Center" Text="{Binding H1Error}" />
+          </StackPanel>
+
+          <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+            <TextBlock Width="56" Text="H2" VerticalAlignment="Center" />
+            <TextBox Width="120" Watermark="4 hex" Text="{Binding H2Hex}" />
+            <TextBlock Foreground="#E11D48" FontSize="12" VerticalAlignment="Center" Text="{Binding H2Error}" />
+          </StackPanel>
+
+          <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+            <TextBlock Width="56" Text="H3" VerticalAlignment="Center" />
+            <TextBox Width="120" Watermark="4 hex" Text="{Binding H3Hex}" />
+            <TextBlock Foreground="#E11D48" FontSize="12" VerticalAlignment="Center" Text="{Binding H3Error}" />
+          </StackPanel>
+
+          <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+            <TextBlock Width="56" Text="MTI" VerticalAlignment="Center" />
+            <TextBox Width="120" Watermark="0200" Text="{Binding Mti}" />
+            <TextBlock Foreground="#E11D48" FontSize="12" VerticalAlignment="Center" Text="{Binding MtiError}" />
+          </StackPanel>
+        </StackPanel>
+
+        <DataGrid ItemsSource="{Binding Fields}"
+                  GridLinesVisibility="None"
+                  IsReadOnly="False"
+                  AutoGenerateColumns="False">
+          <DataGrid.Columns>
+            <DataGridTextColumn Header="F" Binding="{Binding FieldNumber}" IsReadOnly="True" Width="55" />
+            <DataGridTextColumn Header="Name" Binding="{Binding Name}" IsReadOnly="True" Width="260" />
+            <DataGridTextColumn Header="Value" Binding="{Binding Value, Mode=TwoWay}" Width="*" />
+          </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock Text="{Binding Error}" Foreground="#E11D48" FontSize="12" />
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.Column="1" Classes="card card-tight" Margin="12,12,0,0">
+      <Grid RowDefinitions="Auto,Auto,Auto,*" ColumnDefinitions="*">
+        <TextBlock Grid.Row="0" Text="HEX" FontWeight="SemiBold" />
+        <TextBox Grid.Row="1"
+                 Text="{Binding PackedHex}"
+                 Watermark="Output hex"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 MinHeight="140" />
+
+        <TextBlock Grid.Row="2" Margin="0,12,0,0" Text="ASCII preview" FontWeight="SemiBold" />
+        <TextBox Grid.Row="3"
+                 Text="{Binding PackedAsciiPreview}"
+                 Watermark="Printable bytes only"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap" />
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>

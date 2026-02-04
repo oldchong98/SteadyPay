@@ -1,0 +1,120 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Styles.Resources>
+    <Color x:Key="AppAccent1">#FF2D7DFF</Color>
+    <Color x:Key="AppAccent2">#FFB243FF</Color>
+    <Color x:Key="AppAccent3">#FF14B8A6</Color>
+
+    <SolidColorBrush x:Key="AppTextBrush" Color="#FF0B0F19" />
+    <SolidColorBrush x:Key="AppSubtleTextBrush" Color="#FF475569" />
+    <SolidColorBrush x:Key="AppCardBorderBrush" Color="#22FFFFFF" />
+    <SolidColorBrush x:Key="AppCardBrush" Color="#CCFFFFFF" />
+    <SolidColorBrush x:Key="AppInputBrush" Color="#E6FFFFFF" />
+
+    <LinearGradientBrush x:Key="AppWindowBackgroundBrush" StartPoint="0,0" EndPoint="1,1">
+      <GradientStop Offset="0.00" Color="#FFF8FAFF" />
+      <GradientStop Offset="0.45" Color="#FFF4F7FF" />
+      <GradientStop Offset="1.00" Color="#FFF7F7FF" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AppAccentBrush" StartPoint="0,0" EndPoint="1,1">
+      <GradientStop Offset="0.00" Color="{DynamicResource AppAccent1}" />
+      <GradientStop Offset="0.55" Color="{DynamicResource AppAccent2}" />
+      <GradientStop Offset="1.00" Color="{DynamicResource AppAccent3}" />
+    </LinearGradientBrush>
+  </Styles.Resources>
+
+  <Style Selector="Window">
+    <Setter Property="Background" Value="{DynamicResource AppWindowBackgroundBrush}" />
+  </Style>
+
+  <Style Selector="TextBlock">
+    <Setter Property="Foreground" Value="{DynamicResource AppTextBrush}" />
+  </Style>
+
+  <Style Selector="Border.card">
+    <Setter Property="Background" Value="{DynamicResource AppCardBrush}" />
+    <Setter Property="BorderBrush" Value="{DynamicResource AppCardBorderBrush}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="CornerRadius" Value="16" />
+    <Setter Property="Padding" Value="16" />
+    <Setter Property="Effect">
+      <DropShadowEffect BlurRadius="22"
+                        OffsetX="0"
+                        OffsetY="6"
+                        Opacity="0.22"
+                        Color="#66000000" />
+    </Setter>
+  </Style>
+
+  <Style Selector="Border.card-tight">
+    <Setter Property="CornerRadius" Value="14" />
+    <Setter Property="Padding" Value="12" />
+  </Style>
+
+  <Style Selector="Button">
+    <Setter Property="CornerRadius" Value="12" />
+    <Setter Property="Padding" Value="14,10" />
+    <Setter Property="Background" Value="{DynamicResource AppAccentBrush}" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="Foreground" Value="White" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+  </Style>
+  <Style Selector="Button:pointerover">
+    <Setter Property="Opacity" Value="0.92" />
+  </Style>
+  <Style Selector="Button:pressed">
+    <Setter Property="Opacity" Value="0.86" />
+  </Style>
+
+  <Style Selector="TextBox">
+    <Setter Property="CornerRadius" Value="12" />
+    <Setter Property="Background" Value="{DynamicResource AppInputBrush}" />
+    <Setter Property="BorderBrush" Value="#22000000" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Padding" Value="12,10" />
+    <Setter Property="Foreground" Value="{DynamicResource AppTextBrush}" />
+  </Style>
+
+  <Style Selector="ComboBox">
+    <Setter Property="CornerRadius" Value="12" />
+    <Setter Property="Background" Value="{DynamicResource AppInputBrush}" />
+    <Setter Property="BorderBrush" Value="#22000000" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Padding" Value="10,8" />
+    <Setter Property="Foreground" Value="{DynamicResource AppTextBrush}" />
+  </Style>
+
+  <Style Selector="CheckBox">
+    <Setter Property="Foreground" Value="{DynamicResource AppTextBrush}" />
+  </Style>
+
+  <Style Selector="TabControl">
+    <Setter Property="Padding" Value="18" />
+  </Style>
+
+  <Style Selector="TabItem">
+    <Setter Property="Padding" Value="14,10" />
+    <Setter Property="CornerRadius" Value="14" />
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#22000000" />
+    <Setter Property="BorderThickness" Value="1" />
+  </Style>
+  <Style Selector="TabItem:selected">
+    <Setter Property="Background" Value="{DynamicResource AppCardBrush}" />
+    <Setter Property="BorderBrush" Value="#33000000" />
+  </Style>
+
+  <Style Selector="DataGrid">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderThickness" Value="0" />
+  </Style>
+
+  <Style Selector="DataGridColumnHeader">
+    <Setter Property="Background" Value="#10FFFFFF" />
+    <Setter Property="BorderBrush" Value="#22000000" />
+    <Setter Property="BorderThickness" Value="0,0,0,1" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="Foreground" Value="{DynamicResource AppSubtleTextBrush}" />
+  </Style>
+</Styles>

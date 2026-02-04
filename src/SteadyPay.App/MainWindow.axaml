@@ -1,0 +1,18 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:SteadyPay.App.Views"
+        x:Class="SteadyPay.App.MainWindow"
+        Title="SteadyPay"
+        ExtendClientAreaToDecorationsHint="True"
+        ExtendClientAreaTitleBarHeightHint="36"
+        Width="1100"
+        Height="720">
+  <TabControl SelectedIndex="{Binding SelectedTabIndex}">
+    <TabItem Header="Build">
+      <views:AssembleView DataContext="{Binding Assemble}" />
+    </TabItem>
+    <TabItem Header="Parse">
+      <views:DecodeView DataContext="{Binding Decode}" />
+    </TabItem>
+  </TabControl>
+</Window>
